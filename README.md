@@ -44,4 +44,4 @@ This repository contains 5 Power BI dashboard projects demonstrating data analys
 - Data Visualization
 
 ## Author
-Arun Sundar
+Arun Sundar A
